@@ -1,0 +1,616 @@
+{
+  "timestamp": "2026-02-19T00:40:33.037715",
+  "metrics": {
+    "total_queries": 54,
+    "successful_queries": 54,
+    "failed_queries": 0,
+    "cache_hits": 0,
+    "cache_hit_rate": 0.0,
+    "avg_latency": 225.96,
+    "median_latency": 229.29,
+    "min_latency": 144.31,
+    "max_latency": 369.93,
+    "p50_latency": 229.3,
+    "p75_latency": 254.03,
+    "p90_latency": 268.79,
+    "p95_latency": 310.92,
+    "p99_latency": 369.93,
+    "std_dev": 46.86
+  },
+  "detailed_results": [
+    {
+      "question": "Who are the architects for the 222 Rajpur project?",
+      "status": "success",
+      "client_latency": 231.84943199157715,
+      "server_latency": 227.9808521270752,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 227.9808521270752
+      }
+    },
+    {
+      "question": "How many total residences are there in the 222 Rajpur community?",
+      "status": "success",
+      "client_latency": 231.32085800170898,
+      "server_latency": 229.30097579956055,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 229.30097579956055
+      }
+    },
+    {
+      "question": "What is the RERA Registration Number for 222 Rajpur?",
+      "status": "success",
+      "client_latency": 213.547945022583,
+      "server_latency": 209.78689193725586,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 209.78689193725586
+      }
+    },
+    {
+      "question": "How many Townhouse units are available?",
+      "status": "success",
+      "client_latency": 312.9277229309082,
+      "server_latency": 310.91809272766113,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 310.91809272766113
+      }
+    },
+    {
+      "question": "Which forest does the project abut?",
+      "status": "success",
+      "client_latency": 196.29693031311035,
+      "server_latency": 194.2903995513916,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 194.2903995513916
+      }
+    },
+    {
+      "question": "What is the distance to Max Super Speciality Hospital?",
+      "status": "success",
+      "client_latency": 227.54526138305664,
+      "server_latency": 226.54247283935547,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 226.54247283935547
+      }
+    },
+    {
+      "question": "How far is the Jolly Grant Airport from the project?",
+      "status": "success",
+      "client_latency": 220.05295753479004,
+      "server_latency": 220.05295753479004,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 220.05295753479004
+      }
+    },
+    {
+      "question": "What is the Built-up Area of a Townhouse unit?",
+      "status": "success",
+      "client_latency": 374.9561309814453,
+      "server_latency": 369.9326515197754,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 369.9326515197754
+      }
+    },
+    {
+      "question": "What is the Carpet Area of a Courtyard Villa?",
+      "status": "success",
+      "client_latency": 260.6782913208008,
+      "server_latency": 260.6782913208008,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 258.6696147918701
+      }
+    },
+    {
+      "question": "What is the plot size range for Forest Villas?",
+      "status": "success",
+      "client_latency": 254.03118133544922,
+      "server_latency": 254.03118133544922,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 254.03118133544922
+      }
+    },
+    {
+      "question": "What is the ceiling height provided in the residences?",
+      "status": "success",
+      "client_latency": 187.8044605255127,
+      "server_latency": 185.791015625,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 185.791015625
+      }
+    },
+    {
+      "question": "What brand of sanitary fixtures is provided in the bathrooms?",
+      "status": "success",
+      "client_latency": 295.4363822937012,
+      "server_latency": 293.914794921875,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 293.914794921875
+      }
+    },
+    {
+      "question": "What type of windows are installed in the residences?",
+      "status": "success",
+      "client_latency": 154.82616424560547,
+      "server_latency": 152.8167724609375,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 152.8167724609375
+      }
+    },
+    {
+      "question": "What flooring is used in the bedrooms?",
+      "status": "success",
+      "client_latency": 247.30896949768066,
+      "server_latency": 247.30896949768066,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 247.30896949768066
+      }
+    },
+    {
+      "question": "How many car parking spaces are provided per residence?",
+      "status": "success",
+      "client_latency": 182.10244178771973,
+      "server_latency": 180.6795597076416,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 180.6795597076416
+      }
+    },
+    {
+      "question": "What brand of microwave and oven is provided in the kitchen?",
+      "status": "success",
+      "client_latency": 324.31817054748535,
+      "server_latency": 320.1866149902344,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 320.1866149902344
+      }
+    },
+    {
+      "question": "What security systems are available in the community?",
+      "status": "success",
+      "client_latency": 184.79585647583008,
+      "server_latency": 184.16213989257812,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 184.16213989257812
+      }
+    },
+    {
+      "question": "What is the booking amount percentage in the Down Payment Plan?",
+      "status": "success",
+      "client_latency": 299.3922233581543,
+      "server_latency": 295.6061363220215,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 295.6061363220215
+      }
+    },
+    {
+      "question": "Who are the architects for the 222 Rajpur project?",
+      "status": "success",
+      "client_latency": 256.2394142150879,
+      "server_latency": 254.73809242248535,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 254.73809242248535
+      }
+    },
+    {
+      "question": "How many total residences are there in the 222 Rajpur community?",
+      "status": "success",
+      "client_latency": 220.95417976379395,
+      "server_latency": 218.94168853759766,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 218.94168853759766
+      }
+    },
+    {
+      "question": "What is the RERA Registration Number for 222 Rajpur?",
+      "status": "success",
+      "client_latency": 229.89225387573242,
+      "server_latency": 229.28571701049805,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 227.27036476135254
+      }
+    },
+    {
+      "question": "How many Townhouse units are available?",
+      "status": "success",
+      "client_latency": 262.6216411590576,
+      "server_latency": 258.54015350341797,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 258.54015350341797
+      }
+    },
+    {
+      "question": "Which forest does the project abut?",
+      "status": "success",
+      "client_latency": 216.22085571289062,
+      "server_latency": 214.53094482421875,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 214.53094482421875
+      }
+    },
+    {
+      "question": "What is the distance to Max Super Speciality Hospital?",
+      "status": "success",
+      "client_latency": 210.80970764160156,
+      "server_latency": 205.52992820739746,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 205.52992820739746
+      }
+    },
+    {
+      "question": "How far is the Jolly Grant Airport from the project?",
+      "status": "success",
+      "client_latency": 212.2354507446289,
+      "server_latency": 212.2354507446289,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 212.2354507446289
+      }
+    },
+    {
+      "question": "What is the Built-up Area of a Townhouse unit?",
+      "status": "success",
+      "client_latency": 256.0465335845947,
+      "server_latency": 254.52494621276855,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 254.52494621276855
+      }
+    },
+    {
+      "question": "What is the Carpet Area of a Courtyard Villa?",
+      "status": "success",
+      "client_latency": 241.1813735961914,
+      "server_latency": 241.1813735961914,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 241.1813735961914
+      }
+    },
+    {
+      "question": "What is the plot size range for Forest Villas?",
+      "status": "success",
+      "client_latency": 236.60516738891602,
+      "server_latency": 235.5635166168213,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 235.5635166168213
+      }
+    },
+    {
+      "question": "What is the ceiling height provided in the residences?",
+      "status": "success",
+      "client_latency": 178.96723747253418,
+      "server_latency": 178.96723747253418,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 178.96723747253418
+      }
+    },
+    {
+      "question": "What brand of sanitary fixtures is provided in the bathrooms?",
+      "status": "success",
+      "client_latency": 250.54574012756348,
+      "server_latency": 250.54574012756348,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 250.54574012756348
+      }
+    },
+    {
+      "question": "What type of windows are installed in the residences?",
+      "status": "success",
+      "client_latency": 162.60695457458496,
+      "server_latency": 162.60695457458496,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 162.60695457458496
+      }
+    },
+    {
+      "question": "What flooring is used in the bedrooms?",
+      "status": "success",
+      "client_latency": 240.7681941986084,
+      "server_latency": 239.7623062133789,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 239.7623062133789
+      }
+    },
+    {
+      "question": "How many car parking spaces are provided per residence?",
+      "status": "success",
+      "client_latency": 144.31428909301758,
+      "server_latency": 144.31428909301758,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 144.31428909301758
+      }
+    },
+    {
+      "question": "What brand of microwave and oven is provided in the kitchen?",
+      "status": "success",
+      "client_latency": 224.94196891784668,
+      "server_latency": 224.94196891784668,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 224.94196891784668
+      }
+    },
+    {
+      "question": "What security systems are available in the community?",
+      "status": "success",
+      "client_latency": 153.04160118103027,
+      "server_latency": 151.30066871643066,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 151.30066871643066
+      }
+    },
+    {
+      "question": "What is the booking amount percentage in the Down Payment Plan?",
+      "status": "success",
+      "client_latency": 251.326322555542,
+      "server_latency": 251.326322555542,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 251.326322555542
+      }
+    },
+    {
+      "question": "Who are the architects for the 222 Rajpur project?",
+      "status": "success",
+      "client_latency": 198.47893714904785,
+      "server_latency": 196.32744789123535,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 196.32744789123535
+      }
+    },
+    {
+      "question": "How many total residences are there in the 222 Rajpur community?",
+      "status": "success",
+      "client_latency": 204.5912742614746,
+      "server_latency": 204.5912742614746,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 204.5912742614746
+      }
+    },
+    {
+      "question": "What is the RERA Registration Number for 222 Rajpur?",
+      "status": "success",
+      "client_latency": 216.02439880371094,
+      "server_latency": 209.1665267944336,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 209.1665267944336
+      }
+    },
+    {
+      "question": "How many Townhouse units are available?",
+      "status": "success",
+      "client_latency": 252.37083435058594,
+      "server_latency": 252.37083435058594,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 252.37083435058594
+      }
+    },
+    {
+      "question": "Which forest does the project abut?",
+      "status": "success",
+      "client_latency": 175.5509376525879,
+      "server_latency": 170.4573631286621,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 170.4573631286621
+      }
+    },
+    {
+      "question": "What is the distance to Max Super Speciality Hospital?",
+      "status": "success",
+      "client_latency": 260.10727882385254,
+      "server_latency": 258.09717178344727,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 258.09717178344727
+      }
+    },
+    {
+      "question": "How far is the Jolly Grant Airport from the project?",
+      "status": "success",
+      "client_latency": 246.6728687286377,
+      "server_latency": 239.70890045166016,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 239.70890045166016
+      }
+    },
+    {
+      "question": "What is the Built-up Area of a Townhouse unit?",
+      "status": "success",
+      "client_latency": 270.5357074737549,
+      "server_latency": 268.7876224517822,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 268.7876224517822
+      }
+    },
+    {
+      "question": "What is the Carpet Area of a Courtyard Villa?",
+      "status": "success",
+      "client_latency": 239.82524871826172,
+      "server_latency": 238.66534233093262,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 238.66534233093262
+      }
+    },
+    {
+      "question": "What is the plot size range for Forest Villas?",
+      "status": "success",
+      "client_latency": 239.9592399597168,
+      "server_latency": 239.9592399597168,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 239.9592399597168
+      }
+    },
+    {
+      "question": "What is the ceiling height provided in the residences?",
+      "status": "success",
+      "client_latency": 170.4089641571045,
+      "server_latency": 170.4089641571045,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 170.4089641571045
+      }
+    },
+    {
+      "question": "What brand of sanitary fixtures is provided in the bathrooms?",
+      "status": "success",
+      "client_latency": 267.9479122161865,
+      "server_latency": 267.9479122161865,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 267.9479122161865
+      }
+    },
+    {
+      "question": "What type of windows are installed in the residences?",
+      "status": "success",
+      "client_latency": 155.99465370178223,
+      "server_latency": 153.89251708984375,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 153.89251708984375
+      }
+    },
+    {
+      "question": "What flooring is used in the bedrooms?",
+      "status": "success",
+      "client_latency": 256.94775581359863,
+      "server_latency": 256.94775581359863,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 256.94775581359863
+      }
+    },
+    {
+      "question": "How many car parking spaces are provided per residence?",
+      "status": "success",
+      "client_latency": 148.35143089294434,
+      "server_latency": 148.35143089294434,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 148.35143089294434
+      }
+    },
+    {
+      "question": "What brand of microwave and oven is provided in the kitchen?",
+      "status": "success",
+      "client_latency": 235.1665496826172,
+      "server_latency": 235.1665496826172,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 235.1665496826172
+      }
+    },
+    {
+      "question": "What security systems are available in the community?",
+      "status": "success",
+      "client_latency": 151.97157859802246,
+      "server_latency": 151.97157859802246,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 151.97157859802246
+      }
+    },
+    {
+      "question": "What is the booking amount percentage in the Down Payment Plan?",
+      "status": "success",
+      "client_latency": 248.46863746643066,
+      "server_latency": 246.42395973205566,
+      "num_results": 3,
+      "cache_hit": false,
+      "breakdown": {
+        "vector_search": 246.42395973205566
+      }
+    }
+  ]
+}
